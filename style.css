@@ -507,36 +507,29 @@ main { padding-bottom: 100px; }
 
 .contact-list li {
   border-bottom: 1px solid var(--rule);
-  padding: 22px 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
 }
 
-.contact-list .label {
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--blue);
+.contact-link {
   display: flex;
   align-items: center;
-  gap: 9px;
-}
-
-.label-icon {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-  color: var(--blue);
-}
-
-.contact-list .value {
+  gap: 14px;
+  padding: 22px 4px;
   font-family: var(--serif);
   font-size: 1.15rem;
   color: var(--ink);
+  transition: color 0.15s ease;
+}
+
+.contact-link:hover {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.label-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--blue);
 }
 
 .contact-note {
