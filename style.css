@@ -112,6 +112,35 @@ nav.site-nav a.active {
   padding: 76px 0 40px;
 }
 
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 230px;
+  gap: 48px;
+  align-items: start;
+}
+
+.hero-text { min-width: 0; }
+
+.hero-photo {
+  width: 230px;
+  height: 290px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid var(--ink);
+  background: var(--card);
+}
+
+@media (max-width: 720px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-photo {
+    width: 160px;
+    height: 200px;
+    order: -1;
+  }
+}
+
 .eyebrow {
   font-family: var(--mono);
   font-size: 0.8rem;
