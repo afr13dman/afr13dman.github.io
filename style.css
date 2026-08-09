@@ -399,6 +399,23 @@ main { padding-bottom: 100px; }
 
 .role li { margin-bottom: 7px; }
 
+.role-links {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+}
+
+.role-links-label {
+  color: var(--ink-soft);
+  font-style: italic;
+  font-family: var(--sans);
+}
+
+.role-links a::after { content: " \2192"; }
+
 @media (max-width: 640px) {
   .role {
     grid-template-columns: 1px 1fr;
